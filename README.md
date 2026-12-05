@@ -2,7 +2,10 @@
 
 <img src="docs/logo.svg" width="128" alt="TwinnDroid logo: a droid head split in two" />
 
-# TwinnDroid
+# Multi Task By Anon
+
+**A modified, independently maintained version of [TwinnDroid](https://github.com/starlightjulie/TwinnDroid) by [StarlightJulie](https://github.com/starlightjulie). This project is not the official TwinnDroid release and is not endorsed by the original author.**
+
 
 **Run two (or more) copies of the same Android app, each logged into a different account, and lock them away in a sandbox if you want.**
 
