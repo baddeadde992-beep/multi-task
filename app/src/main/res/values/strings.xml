@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- English source strings. Translations live in values-*/strings.xml. -->
 <resources>
-    <string name="app_name" translatable="false">TwinnDroid</string>
+    <string name="app_name" translatable="false">Multi Task By Anon</string>
     <string name="channel_updates">Clone updates</string>
-    <string name="channel_app_updates">TwinnDroid updates</string>
-    <string name="update_notice_title">TwinnDroid %1$s is out</string>
+    <string name="channel_app_updates">Multi Task By Anon updates</string>
+    <string name="update_notice_title">Multi Task By Anon %1$s is out</string>
     <string name="update_notice_text">Tap to see what\'s new and update.</string>
     <string name="clone_update_one">Clone update available</string>
     <string name="clone_update_many">Clone updates available: %1$d</string>
@@ -34,7 +34,7 @@
     <string name="tap_to_return">Tap anywhere to return</string>
     <string name="credit_made_by">Made by</string>
     <string name="update_title">Update available</string>
-    <string name="update_versions">TwinnDroid %1$s is out. You have %2$s.</string>
+    <string name="update_versions">Multi Task By Anon %1$s is out. You have %2$s.</string>
     <string name="update_now">Update now</string>
     <string name="update_dismiss">Dismiss</string>
     <string name="update_in_app">Download and install updates in TwinnDroid</string>
