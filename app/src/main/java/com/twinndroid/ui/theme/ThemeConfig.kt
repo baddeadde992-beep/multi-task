@@ -130,9 +130,9 @@ object ThemePresets {
             icon = "Rose",
         ),
         ThemePreset(
-            "mono", "High contrast",
-            dark = Palette(0xFFFFFFFF, 0xFFBDBDBD, 0xFFFFEB3B, 0xFF000000, 0xFF1A1A1A, 0xFF000000, 0xFF424242),
-            light = Palette(0xFF000000, 0xFF424242, 0xFF8D6E00, 0xFFFFFFFF, 0xFFEEEEEE, 0xFF212121, 0xFF616161),
+            "mono", "Multi Task Mono",
+            dark = Palette(0xFFFFFFFF, 0xFFBDBDBD, 0xFF9E9E9E, 0xFF000000, 0xFF1A1A1A, 0xFF000000, 0xFF424242),
+            light = Palette(0xFF000000, 0xFF424242, 0xFF616161, 0xFFFFFFFF, 0xFFEEEEEE, 0xFF212121, 0xFF616161),
             icon = "Mono",
         ),
         ThemePreset(
@@ -176,28 +176,28 @@ data class SavedTheme(val name: String, val look: ThemeConfig)
 
 @Serializable
 data class ThemeConfig(
-    val presetId: String = "twinn",
-    val mode: ThemeMode = ThemeMode.SYSTEM,
+    val presetId: String = "mono",
+    val mode: ThemeMode = ThemeMode.DARK,
     /** Material You: colours from the wallpaper (Android 12+). Overrides preset and custom. */
     val dynamicColor: Boolean = false,
     /** When set, replaces the preset entirely (the palette's own background decides light/dark). */
     val custom: Palette? = null,
     val fontScale: Float = 1f,
-    val background: BgAnimation = BgAnimation.SPACE,
+    val background: BgAnimation = BgAnimation.NONE,
     /** Background drifts slightly when the phone is tilted. */
-    val parallax: Boolean = true,
+    val parallax: Boolean = false,
     /** True-black background in dark mode (saves battery on OLED). */
-    val pureBlack: Boolean = false,
+    val pureBlack: Boolean = true,
     /** Thin edge around cards, panels and buttons. */
     val outlines: Boolean = true,
     /** Translucent cards that let the background animation show through. */
-    val glassCards: Boolean = true,
+    val glassCards: Boolean = false,
     /** Switch the TwinnDroid launcher icon along with the theme preset. */
     val matchIcon: Boolean = false,
     val header: HeaderSettings = HeaderSettings(),
     val savedThemes: List<SavedTheme> = emptyList(),
     /** The intro played on a launcher start. Not part of a saved look. */
-    val openingAnimation: OpeningAnimation = OpeningAnimation.DEFAULT,
+    val openingAnimation: OpeningAnimation = OpeningAnimation.OFF,
 ) {
     fun palette(systemDark: Boolean): Palette {
         custom?.let { return it }
