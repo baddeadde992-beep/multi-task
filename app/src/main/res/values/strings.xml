@@ -66,11 +66,11 @@
     <string name="shizuku_use">Use Shizuku for installs</string>
     <string name="shizuku_use_desc">Falls back to Android\'s installer when unavailable.</string>
     <string name="updates">Updates</string>
-    <string name="updates_desc">TwinnDroid checks every few hours whether the original of a clone was updated, and notifies you. Rebuilding keeps the clone\'s data and login because it\'s signed with the same key.</string>
+    <string name="updates_desc">Multi Task checks every few hours whether the original of a clone was updated, and notifies you. Rebuilding keeps the clone\'s data and login because it\'s signed with the same key.</string>
     <string name="auto_update">Auto-update in background</string>
     <string name="auto_update_desc">Rebuilds and installs silently. Requires Shizuku.</string>
     <string name="check_app_updates">Check for TwinnDroid updates</string>
-    <string name="check_app_updates_desc">Asks GitHub for a new release when the app starts.</string>
+    <string name="check_app_updates_desc">Checks GitHub for a Multi Task By Anon release when enabled. This is off by default until this fork publishes its own releases.</string>
     <string name="check_now">Check now</string>
     <string name="signing_key">Signing key</string>
     <string name="signing_key_desc">All clones are signed with this key. Back it up — after reinstalling TwinnDroid you need the same key to update existing clones.</string>
@@ -87,7 +87,7 @@
     <string name="backup_restored">Backup restored. Your clones are back.</string>
     <string name="restore_failed">Restore failed: %1$s</string>
     <string name="about">About</string>
-    <string name="about_desc">Clones are real, separately installed apps: TwinnDroid renames the package, provider authorities and custom permissions inside the APK, applies your name/icon/permission tweaks, then re-signs it. Nothing runs inside TwinnDroid and no root is needed.</string>
+    <string name="about_desc">Multi Task By Anon is a modified version of TwinnDroid by StarlightJulie, not an official TwinnDroid release. Original project: github.com/starlightjulie/TwinnDroid. Clones are separately installed apps: the app changes package identifiers and selected APK metadata, applies your name, icon and permission settings, then re-signs the result. No root is needed.</string>
     <string name="official_build">Official build</string>
     <string name="unofficial_build">Unofficial build</string>
     <string name="unofficial_build_desc">This copy isn\'t signed with the official release key, so it didn\'t come from the official GitHub releases. It may be modified.</string>
