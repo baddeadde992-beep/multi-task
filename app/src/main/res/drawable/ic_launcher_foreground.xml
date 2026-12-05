@@ -1,12 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- TwinnDroid "split droid": one head split in two, the clone half lifting away. -->
+<!-- Original Multi Task By Anon mark: three stacked app windows. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#FFFFFFFF" android:pathData="M30,66A22,22 0,0 1,52 44L52,66Z" />
-    <path android:pathData="M41,47L37,39" android:strokeWidth="2.8" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
-    <path android:fillColor="#FF1E1450" android:pathData="M44,57m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
-    <path android:fillColor="#FF2EE6B6" android:pathData="M56,38A22,22 0,0 1,78 60L56,60Z" />
-    <path android:pathData="M67,41L71,33" android:strokeWidth="2.8" android:strokeColor="#FF2EE6B6" android:strokeLineCap="round" />
-    <path android:fillColor="#FF1E1450" android:pathData="M65,51m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
-    <path android:fillColor="#8CFFFFFF" android:pathData="M31.6,72h44.8a1.6,1.6 0,0 1,0 3.2h-44.8a1.6,1.6 0,0 1,0 -3.2z" />
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M32,27h38a6,6 0,0 1,6 6v30a6,6 0,0 1,-6 6h-38a6,6 0,0 1,-6 -6v-30a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#FF080808"
+        android:pathData="M34,34h34v27h-34z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40,39h38a6,6 0,0 1,6 6v30a6,6 0,0 1,-6 6h-38a6,6 0,0 1,-6 -6v-30a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#FF080808"
+        android:pathData="M42,46h34v27h-34z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,51h18v4h-18zM48,60h24v4h-24z" />
 </vector>
