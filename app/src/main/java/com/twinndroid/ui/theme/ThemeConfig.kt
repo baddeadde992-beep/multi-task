@@ -229,7 +229,7 @@ data class ThemeConfig(
 /** The big title card on the Clones tab and the pills around its buttons, title and icon. */
 @Serializable
 data class HeaderSettings(
-    val style: HeaderStyle = HeaderStyle.GRADIENT,
+    val style: HeaderStyle = HeaderStyle.SOLID,
     /** Card opacity, 0..1. */
     val opacity: Float = 1f,
     /** Background blur behind the card in dp (Android 12+). */
